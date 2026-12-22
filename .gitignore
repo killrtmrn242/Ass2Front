@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-profiling/
+*/stats/
+*.log
+.DS_Store
+scripts/_dbg.mjs
+docs/report-src/node_modules/

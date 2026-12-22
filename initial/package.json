@@ -1,0 +1,27 @@
+{
+  "name": "precision-n-initial",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Precision-N dashboard - INITIAL (unoptimized) version",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:profiling": "vite build --mode profiling --outDir dist-profiling",
+    "preview": "vite preview --port 4173 --strictPort",
+    "preview:profiling": "vite preview --port 4183 --strictPort --outDir dist-profiling"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "lodash": "^4.17.21",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "vite": "^8.4.5"
+  }
+}
