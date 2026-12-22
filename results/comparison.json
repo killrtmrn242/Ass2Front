@@ -1,0 +1,641 @@
+[
+ {
+  "group": "Load (profiling build)",
+  "metric": "First React commit (dashboard mounted)",
+  "initial": 715.6999999284744,
+  "optimized": 311.60000002384186,
+  "unit": "ms",
+  "digits": 0,
+  "change": 56.46220482674549
+ },
+ {
+  "group": "Load (profiling build)",
+  "metric": "Mount render duration (Profiler)",
+  "initial": 441.00000035762787,
+  "optimized": 168.2000002861023,
+  "unit": "ms",
+  "digits": 1,
+  "change": 61.85941039689321
+ },
+ {
+  "group": "Load (profiling build)",
+  "metric": "Long-task time during load",
+  "initial": 1921,
+  "optimized": 343,
+  "unit": "ms",
+  "digits": 0,
+  "change": 82.14471629359709
+ },
+ {
+  "group": "Load (profiling build)",
+  "metric": "DOM nodes after load",
+  "initial": 80117,
+  "optimized": 5466,
+  "unit": "",
+  "digits": 0,
+  "change": 93.17747793851493
+ },
+ {
+  "group": "Load (profiling build)",
+  "metric": "JS heap after load (after GC)",
+  "initial": 63.15201187133789,
+  "optimized": 16.526439666748047,
+  "unit": "MB",
+  "digits": 1,
+  "change": 73.83069964513874
+ },
+ {
+  "group": "Step: Idle 5 s",
+  "metric": "React commits",
+  "initial": 7,
+  "optimized": 6,
+  "unit": "",
+  "digits": 0,
+  "change": 14.285714285714285
+ },
+ {
+  "group": "Step: Idle 5 s",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 881.1999994516373,
+  "optimized": 0.3999999761581421,
+  "unit": "ms",
+  "digits": 1,
+  "change": 99.95460735628609
+ },
+ {
+  "group": "Step: Idle 5 s",
+  "metric": "TableRow renders",
+  "initial": 35000,
+  "optimized": 0,
+  "unit": "",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Idle 5 s",
+  "metric": "Total blocking time",
+  "initial": 2607,
+  "optimized": 0,
+  "unit": "ms",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Type search",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 1139.5,
+  "optimized": 19.5,
+  "unit": "ms",
+  "digits": 0,
+  "change": 98.28872312417727
+ },
+ {
+  "group": "Step: Type search",
+  "metric": "React commits",
+  "initial": 10,
+  "optimized": 11,
+  "unit": "",
+  "digits": 0,
+  "change": -10.0
+ },
+ {
+  "group": "Step: Type search",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 1109.800000667572,
+  "optimized": 15.300000071525574,
+  "unit": "ms",
+  "digits": 1,
+  "change": 98.62137321478444
+ },
+ {
+  "group": "Step: Type search",
+  "metric": "TableRow renders",
+  "initial": 37715,
+  "optimized": 92,
+  "unit": "",
+  "digits": 0,
+  "change": 99.75606522603738
+ },
+ {
+  "group": "Step: Type search",
+  "metric": "Total blocking time",
+  "initial": 2808,
+  "optimized": 0,
+  "unit": "ms",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Clear search",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 1305.5,
+  "optimized": 16.299999952316284,
+  "unit": "ms",
+  "digits": 0,
+  "change": 98.75143623498151
+ },
+ {
+  "group": "Step: Clear search",
+  "metric": "React commits",
+  "initial": 11,
+  "optimized": 12,
+  "unit": "",
+  "digits": 0,
+  "change": -9.090909090909092
+ },
+ {
+  "group": "Step: Clear search",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 1443.5000013113022,
+  "optimized": 11.600000023841858,
+  "unit": "ms",
+  "digits": 1,
+  "change": 99.19639764369212
+ },
+ {
+  "group": "Step: Clear search",
+  "metric": "TableRow renders",
+  "initial": 46810,
+  "optimized": 92,
+  "unit": "",
+  "digits": 0,
+  "change": 99.80346079897457
+ },
+ {
+  "group": "Step: Clear search",
+  "metric": "Total blocking time",
+  "initial": 3868,
+  "optimized": 0,
+  "unit": "ms",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Sort \u00d72",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 1685.8000000715256,
+  "optimized": 16.199999928474426,
+  "unit": "ms",
+  "digits": 0,
+  "change": 99.03903191791511
+ },
+ {
+  "group": "Step: Sort \u00d72",
+  "metric": "React commits",
+  "initial": 13,
+  "optimized": 3,
+  "unit": "",
+  "digits": 0,
+  "change": 76.92307692307693
+ },
+ {
+  "group": "Step: Sort \u00d72",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 4676.800002574921,
+  "optimized": 7.800000071525574,
+  "unit": "ms",
+  "digits": 1,
+  "change": 99.83321929380706
+ },
+ {
+  "group": "Step: Sort \u00d72",
+  "metric": "TableRow renders",
+  "initial": 65000,
+  "optimized": 46,
+  "unit": "",
+  "digits": 0,
+  "change": 99.92923076923077
+ },
+ {
+  "group": "Step: Sort \u00d72",
+  "metric": "Total blocking time",
+  "initial": 8517,
+  "optimized": 0,
+  "unit": "ms",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Select 3 rows",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 1640.8999999761581,
+  "optimized": 181.5,
+  "unit": "ms",
+  "digits": 0,
+  "change": 88.93899689178882
+ },
+ {
+  "group": "Step: Select 3 rows",
+  "metric": "React commits",
+  "initial": 123,
+  "optimized": 14,
+  "unit": "",
+  "digits": 0,
+  "change": 88.6178861788618
+ },
+ {
+  "group": "Step: Select 3 rows",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 15874.700005412102,
+  "optimized": 69.39999997615814,
+  "unit": "ms",
+  "digits": 1,
+  "change": 99.56282638441988
+ },
+ {
+  "group": "Step: Select 3 rows",
+  "metric": "TableRow renders",
+  "initial": 230000,
+  "optimized": 69,
+  "unit": "",
+  "digits": 0,
+  "change": 99.97
+ },
+ {
+  "group": "Step: Select 3 rows",
+  "metric": "Total blocking time",
+  "initial": 27004,
+  "optimized": 95,
+  "unit": "ms",
+  "digits": 0,
+  "change": 99.64820026662716
+ },
+ {
+  "group": "Step: N_opt slider \u00d75",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 3101.100000023842,
+  "optimized": 85.20000004768372,
+  "unit": "ms",
+  "digits": 0,
+  "change": 97.25258778991234
+ },
+ {
+  "group": "Step: N_opt slider \u00d75",
+  "metric": "React commits",
+  "initial": 31,
+  "optimized": 17,
+  "unit": "",
+  "digits": 0,
+  "change": 45.16129032258064
+ },
+ {
+  "group": "Step: N_opt slider \u00d75",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 6339.699998617172,
+  "optimized": 84.00000059604645,
+  "unit": "ms",
+  "digits": 1,
+  "change": 98.67501615826666
+ },
+ {
+  "group": "Step: N_opt slider \u00d75",
+  "metric": "TableRow renders",
+  "initial": 65000,
+  "optimized": 115,
+  "unit": "",
+  "digits": 0,
+  "change": 99.82307692307693
+ },
+ {
+  "group": "Step: N_opt slider \u00d75",
+  "metric": "Total blocking time",
+  "initial": 10281,
+  "optimized": 33,
+  "unit": "ms",
+  "digits": 0,
+  "change": 99.67901955062737
+ },
+ {
+  "group": "Step: Date slider \u00d72",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 2999,
+  "optimized": 70.40000009536743,
+  "unit": "ms",
+  "digits": 0,
+  "change": 97.65255084710346
+ },
+ {
+  "group": "Step: Date slider \u00d72",
+  "metric": "React commits",
+  "initial": 21,
+  "optimized": 8,
+  "unit": "",
+  "digits": 0,
+  "change": 61.904761904761905
+ },
+ {
+  "group": "Step: Date slider \u00d72",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 3174.300000667572,
+  "optimized": 29.5,
+  "unit": "ms",
+  "digits": 1,
+  "change": 99.07066124834463
+ },
+ {
+  "group": "Step: Date slider \u00d72",
+  "metric": "TableRow renders",
+  "initial": 35000,
+  "optimized": 46,
+  "unit": "",
+  "digits": 0,
+  "change": 99.86857142857143
+ },
+ {
+  "group": "Step: Date slider \u00d72",
+  "metric": "Total blocking time",
+  "initial": 5249,
+  "optimized": 2,
+  "unit": "ms",
+  "digits": 0,
+  "change": 99.96189750428654
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "React commits",
+  "initial": 20,
+  "optimized": 380,
+  "unit": "",
+  "digits": 0,
+  "change": -1800.0
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 2022.0000009536743,
+  "optimized": 197.7000002861023,
+  "unit": "ms",
+  "digits": 1,
+  "change": 90.22255191924543
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "TableRow renders",
+  "initial": 30000,
+  "optimized": 1663,
+  "unit": "",
+  "digits": 0,
+  "change": 94.45666666666666
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "Total blocking time",
+  "initial": 4335,
+  "optimized": 0,
+  "unit": "ms",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "Average FPS while scrolling",
+  "initial": 5.747035607195845,
+  "optimized": 124.88375182675705,
+  "unit": "fps",
+  "digits": 1,
+  "change": 2073.011624817332
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "p95 frame time",
+  "initial": 499.3000000000029,
+  "optimized": 13.900000000001455,
+  "unit": "ms",
+  "digits": 1,
+  "change": 97.21610254356071
+ },
+ {
+  "group": "Step: Scroll table",
+  "metric": "JS heap after scrolling",
+  "initial": 68.03421401977539,
+  "optimized": 24.916873931884766,
+  "unit": "MB",
+  "digits": 1,
+  "change": 63.375965621294284
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "Worst interaction latency (input \u2192 next frame)",
+  "initial": 54.799999952316284,
+  "optimized": 12,
+  "unit": "ms",
+  "digits": 0,
+  "change": 78.10218976196772
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "React commits",
+  "initial": 36,
+  "optimized": 10,
+  "unit": "",
+  "digits": 0,
+  "change": 72.22222222222221
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "\u03a3 render time (Profiler)",
+  "initial": 3058.3000009059906,
+  "optimized": 183,
+  "unit": "ms",
+  "digits": 1,
+  "change": 94.01628355799666
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "TableRow renders",
+  "initial": 15000,
+  "optimized": 0,
+  "unit": "",
+  "digits": 0,
+  "change": 100.0
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "Total blocking time",
+  "initial": 7605,
+  "optimized": 551,
+  "unit": "ms",
+  "digits": 0,
+  "change": 92.75476660092045
+ },
+ {
+  "group": "Step: \u2192 Analytics",
+  "metric": "Time until 4 charts are drawn",
+  "initial": 6913.200000047684,
+  "optimized": 1195,
+  "unit": "ms",
+  "digits": 0,
+  "change": 82.71422785407977
+ },
+ {
+  "group": "Bundle",
+  "metric": "JS on critical path (raw)",
+  "initial": 1196.8,
+  "optimized": 290.1,
+  "unit": "KB",
+  "digits": 1,
+  "change": 75.76036096256684
+ },
+ {
+  "group": "Bundle",
+  "metric": "JS on critical path (gzip)",
+  "initial": 364,
+  "optimized": 93,
+  "unit": "KB",
+  "digits": 1,
+  "change": 74.45054945054946
+ },
+ {
+  "group": "Bundle",
+  "metric": "Total JS emitted (raw)",
+  "initial": 1579.2,
+  "optimized": 1531.4,
+  "unit": "KB",
+  "digits": 1,
+  "change": 3.0268490374873327
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Performance score",
+  "initial": 70,
+  "optimized": 92,
+  "unit": "/100",
+  "digits": 0,
+  "change": 31.428571428571427
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "First Contentful Paint",
+  "initial": 1136.4102,
+  "optimized": 758.3923,
+  "unit": "ms",
+  "digits": 0,
+  "change": 33.264212165642306
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Largest Contentful Paint",
+  "initial": 1136.4102,
+  "optimized": 758.3923,
+  "unit": "ms",
+  "digits": 0,
+  "change": 33.264212165642306
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Speed Index",
+  "initial": 2696.1213779638574,
+  "optimized": 1148.1603160735797,
+  "unit": "ms",
+  "digits": 0,
+  "change": 57.41436845322283
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Total Blocking Time",
+  "initial": 19935,
+  "optimized": 348,
+  "unit": "ms",
+  "digits": 0,
+  "change": 98.2543265613243
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "JS execution time",
+  "initial": 19472.139999999898,
+  "optimized": 545.4880000000069,
+  "unit": "ms",
+  "digits": 0,
+  "change": 97.19862326380145
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Main-thread work",
+  "initial": 28100.795999997652,
+  "optimized": 1002.4720000000059,
+  "unit": "ms",
+  "digits": 0,
+  "change": 96.43258504136293
+ },
+ {
+  "group": "Lighthouse (mobile)",
+  "metric": "Unused JavaScript",
+  "initial": 285.439453125,
+  "optimized": 40.52734375,
+  "unit": "KB",
+  "digits": 0,
+  "change": 85.80177221252865
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Performance score",
+  "initial": 69,
+  "optimized": 100,
+  "unit": "/100",
+  "digits": 0,
+  "change": 44.927536231884055
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "First Contentful Paint",
+  "initial": 205.72590000000002,
+  "optimized": 208.15409999999997,
+  "unit": "ms",
+  "digits": 0,
+  "change": -1.1803083617570498
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Largest Contentful Paint",
+  "initial": 205.72590000000002,
+  "optimized": 208.15409999999997,
+  "unit": "ms",
+  "digits": 0,
+  "change": -1.1803083617570498
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Speed Index",
+  "initial": 1210.9807590693997,
+  "optimized": 379.4304466347095,
+  "unit": "ms",
+  "digits": 0,
+  "change": 68.66750823305485
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Total Blocking Time",
+  "initial": 3452.6370499999994,
+  "optimized": 23,
+  "unit": "ms",
+  "digits": 0,
+  "change": 99.33384251901022
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "JS execution time",
+  "initial": 5067.776999999973,
+  "optimized": 129.96600000000063,
+  "unit": "ms",
+  "digits": 0,
+  "change": 97.43544358798738
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Main-thread work",
+  "initial": 7196.95899999923,
+  "optimized": 242.69200000000134,
+  "unit": "ms",
+  "digits": 0,
+  "change": 96.62785351424084
+ },
+ {
+  "group": "Lighthouse (desktop)",
+  "metric": "Unused JavaScript",
+  "initial": 285.439453125,
+  "optimized": 40.52734375,
+  "unit": "KB",
+  "digits": 0,
+  "change": 85.80177221252865
+ }
+]

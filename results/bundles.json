@@ -1,0 +1,336 @@
+{
+  "initial": {
+    "assets": [
+      {
+        "file": "index-qfCuCN9e.js",
+        "type": "js",
+        "critical": true,
+        "rawKB": 1196.8,
+        "gzipKB": 364,
+        "brotliKB": 302.8
+      },
+      {
+        "file": "html2canvas-DOy48M2l.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 194.2,
+        "gzipKB": 44.8,
+        "brotliKB": 36.3
+      },
+      {
+        "file": "index.es-C1U-1ANJ.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 156.6,
+        "gzipKB": 50.7,
+        "brotliKB": 45
+      },
+      {
+        "file": "purify.es-BKhw-OoW.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 31.6,
+        "gzipKB": 12.5,
+        "brotliKB": 11.2
+      },
+      {
+        "file": "index-D5AX_IIm.css",
+        "type": "css",
+        "critical": true,
+        "rawKB": 5.1,
+        "gzipKB": 1.8,
+        "brotliKB": 1.6
+      }
+    ],
+    "totals": {
+      "jsFiles": 4,
+      "allJsRawKB": 1579.2,
+      "allJsGzipKB": 472,
+      "initialJsFiles": 1,
+      "initialJsRawKB": 1196.8,
+      "initialJsGzipKB": 364,
+      "initialJsBrotliKB": 302.8,
+      "lazyJsRawKB": 382.4
+    },
+    "packages": [
+      {
+        "name": "recharts",
+        "renderedKB": 724.8,
+        "gzipKB": 221.2
+      },
+      {
+        "name": "react-dom",
+        "renderedKB": 523.9,
+        "gzipKB": 98.9
+      },
+      {
+        "name": "jspdf",
+        "renderedKB": 454.8,
+        "gzipKB": 114.5
+      },
+      {
+        "name": "html2canvas",
+        "renderedKB": 319.9,
+        "gzipKB": 59.4
+      },
+      {
+        "name": "lodash",
+        "renderedKB": 176.7,
+        "gzipKB": 38.2
+      },
+      {
+        "name": "core-js",
+        "renderedKB": 152.8,
+        "gzipKB": 70.6
+      },
+      {
+        "name": "canvg",
+        "renderedKB": 135.2,
+        "gzipKB": 29.3
+      },
+      {
+        "name": "react-router",
+        "renderedKB": 91.4,
+        "gzipKB": 22.5
+      },
+      {
+        "name": "pako",
+        "renderedKB": 90.7,
+        "gzipKB": 19.9
+      },
+      {
+        "name": "dompurify",
+        "renderedKB": 72.7,
+        "gzipKB": 17.9
+      },
+      {
+        "name": "(application code)",
+        "renderedKB": 60.7,
+        "gzipKB": 20.3
+      },
+      {
+        "name": "es-toolkit",
+        "renderedKB": 39.5,
+        "gzipKB": 18
+      },
+      {
+        "name": "d3-shape",
+        "renderedKB": 32.5,
+        "gzipKB": 5.6
+      },
+      {
+        "name": "immer",
+        "renderedKB": 28.8,
+        "gzipKB": 7.3
+      },
+      {
+        "name": "@reduxjs/toolkit",
+        "renderedKB": 28,
+        "gzipKB": 7.2
+      }
+    ]
+  },
+  "optimized": {
+    "assets": [
+      {
+        "file": "charts-CU-WUQad.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 457.1,
+        "gzipKB": 125.2,
+        "brotliKB": 104.5
+      },
+      {
+        "file": "jspdf.es.min-Bvz-2p6E.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 388.9,
+        "gzipKB": 124.8,
+        "brotliKB": 105
+      },
+      {
+        "file": "react-vendor-B6xjR-9h.js",
+        "type": "js",
+        "critical": true,
+        "rawKB": 249.5,
+        "gzipKB": 78.1,
+        "brotliKB": 67.7
+      },
+      {
+        "file": "html2canvas-CPrmOzHZ.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 194.2,
+        "gzipKB": 44.9,
+        "brotliKB": 36.4
+      },
+      {
+        "file": "index.es-CRc9J--C.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 156.7,
+        "gzipKB": 50.7,
+        "brotliKB": 45
+      },
+      {
+        "file": "index-DWebQOFy.js",
+        "type": "js",
+        "critical": true,
+        "rawKB": 39.8,
+        "gzipKB": 14.5,
+        "brotliKB": 13
+      },
+      {
+        "file": "purify.es-BKhw-OoW.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 31.6,
+        "gzipKB": 12.5,
+        "brotliKB": 11.2
+      },
+      {
+        "file": "index-D5AX_IIm.css",
+        "type": "css",
+        "critical": true,
+        "rawKB": 5.1,
+        "gzipKB": 1.8,
+        "brotliKB": 1.6
+      },
+      {
+        "file": "Prescription-CI9n0O1z.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 5.1,
+        "gzipKB": 2.2,
+        "brotliKB": 2
+      },
+      {
+        "file": "Analytics-Cus0JBKG.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 3.7,
+        "gzipKB": 1.4,
+        "brotliKB": 1.2
+      },
+      {
+        "file": "Methodology-ue6GwuJb.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 1.8,
+        "gzipKB": 0.9,
+        "brotliKB": 0.8
+      },
+      {
+        "file": "DetailChart-fRzBhnJI.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 1.3,
+        "gzipKB": 0.6,
+        "brotliKB": 0.6
+      },
+      {
+        "file": "PerfHud-C_grfyx0.js",
+        "type": "js",
+        "critical": false,
+        "rawKB": 0.9,
+        "gzipKB": 0.5,
+        "brotliKB": 0.4
+      },
+      {
+        "file": "rolldown-runtime-BLXQ4ufn.js",
+        "type": "js",
+        "critical": true,
+        "rawKB": 0.8,
+        "gzipKB": 0.4,
+        "brotliKB": 0.4
+      }
+    ],
+    "totals": {
+      "jsFiles": 13,
+      "allJsRawKB": 1531.4,
+      "allJsGzipKB": 456.7,
+      "initialJsFiles": 3,
+      "initialJsRawKB": 290.1,
+      "initialJsGzipKB": 93,
+      "initialJsBrotliKB": 81.1,
+      "lazyJsRawKB": 1241.3
+    },
+    "packages": [
+      {
+        "name": "recharts",
+        "renderedKB": 726.1,
+        "gzipKB": 221.4
+      },
+      {
+        "name": "react-dom",
+        "renderedKB": 523.9,
+        "gzipKB": 98.9
+      },
+      {
+        "name": "jspdf",
+        "renderedKB": 454.8,
+        "gzipKB": 114.5
+      },
+      {
+        "name": "html2canvas",
+        "renderedKB": 319.9,
+        "gzipKB": 59.4
+      },
+      {
+        "name": "core-js",
+        "renderedKB": 152.8,
+        "gzipKB": 70.6
+      },
+      {
+        "name": "canvg",
+        "renderedKB": 135.2,
+        "gzipKB": 29.3
+      },
+      {
+        "name": "react-router",
+        "renderedKB": 91,
+        "gzipKB": 22.4
+      },
+      {
+        "name": "pako",
+        "renderedKB": 90.7,
+        "gzipKB": 19.9
+      },
+      {
+        "name": "dompurify",
+        "renderedKB": 72.7,
+        "gzipKB": 17.9
+      },
+      {
+        "name": "(application code)",
+        "renderedKB": 66,
+        "gzipKB": 22.7
+      },
+      {
+        "name": "es-toolkit",
+        "renderedKB": 39.5,
+        "gzipKB": 18
+      },
+      {
+        "name": "d3-shape",
+        "renderedKB": 32.4,
+        "gzipKB": 5.6
+      },
+      {
+        "name": "immer",
+        "renderedKB": 28.8,
+        "gzipKB": 7.3
+      },
+      {
+        "name": "@reduxjs/toolkit",
+        "renderedKB": 27.9,
+        "gzipKB": 7.2
+      },
+      {
+        "name": "d3-scale",
+        "renderedKB": 25.7,
+        "gzipKB": 5.3
+      }
+    ]
+  }
+}

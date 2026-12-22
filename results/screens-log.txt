@@ -1,0 +1,12 @@
+saved 01-initial-dashboard-hud.png
+saved 01b-initial-table-hud.png
+saved 02-optimized-dashboard-hud.png
+saved 02b-optimized-table-hud.png
+saved 03-analytics.png
+saved 04-prescription.png
+saved 05-bundle-treemap-initial.png
+saved 06-bundle-treemap-optimized.png
+saved 07-lighthouse-mobile-initial.png
+saved 08-lighthouse-mobile-optimized.png
+saved 09-lighthouse-desktop-initial.png
+saved 10-lighthouse-desktop-optimized.png

@@ -1,0 +1,64 @@
+run 1/5 initial (attempt 1) ... load 1500 ms, search input latency 2629 ms
+run 1/5 optimized (attempt 1) ... load 457 ms, search input latency 21 ms
+run 2/5 optimized (attempt 1) ... load 511 ms, search input latency 20 ms
+run 2/5 initial (attempt 1) ... load 1102 ms, search input latency 1325 ms
+run 3/5 initial (attempt 1) ... load 716 ms, search input latency 1140 ms
+run 3/5 optimized (attempt 1) ... load 285 ms, search input latency 26 ms
+run 4/5 optimized (attempt 1) ... load 312 ms, search input latency 19 ms
+run 4/5 initial (attempt 1) ... load 706 ms, search input latency 688 ms
+run 5/5 initial (attempt 1) ... load 543 ms, search input latency 626 ms
+run 5/5 optimized (attempt 1) ... load 252 ms, search input latency 17 ms
+{
+ "initial": {
+  "domContentLoaded": 275.5,
+  "loadEvent": 275.59999990463257,
+  "fcp": 1596,
+  "lcp": 1596,
+  "firstCommit": 715.6999999284744,
+  "mountRender": 441.00000035762787,
+  "jsDecodedKB": 1214.0595703125,
+  "jsRequests": 1,
+  "longTaskTime": 1921,
+  "tbt": 1521,
+  "domNodes": 80117,
+  "heapMB": 63.15201187133789,
+  "renders": {
+   "App": 5,
+   "Header": 5,
+   "Dashboard": 5,
+   "ControlsPanel": 5,
+   "SummaryStats": 5,
+   "FieldHeatmap": 5,
+   "DetailPanel": 5,
+   "DataTable": 5,
+   "TableRow": 25000
+  }
+ },
+ "optimized": {
+  "domContentLoaded": 133.89999997615814,
+  "loadEvent": 134.10000002384186,
+  "fcp": 488,
+  "lcp": 488,
+  "firstCommit": 311.60000002384186,
+  "mountRender": 168.2000002861023,
+  "jsDecodedKB": 307.275390625,
+  "jsRequests": 3,
+  "longTaskTime": 343,
+  "tbt": 243,
+  "domNodes": 5466,
+  "heapMB": 16.526439666748047,
+  "renders": {
+   "App": 1,
+   "Header": 1,
+   "SyncClock": 2,
+   "Dashboard": 1,
+   "ControlsPanel": 1,
+   "SummaryStats": 1,
+   "FieldHeatmap": 1,
+   "HeatmapCells": 1,
+   "DetailPanel": 1,
+   "DataTable": 1,
+   "TableRow": 23
+  }
+ }
+}

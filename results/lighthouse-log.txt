@@ -1,0 +1,12 @@
+desktop initial run 1: score 69, LCP 210, TBT 3632
+desktop initial run 2: score 69, LCP 206, TBT 3453
+desktop initial run 3: score 69, LCP 205, TBT 3306
+desktop optimized run 1: score 100, LCP 212, TBT 23
+desktop optimized run 2: score 100, LCP 208, TBT 25
+desktop optimized run 3: score 100, LCP 208, TBT 23
+mobile initial run 1: score 70, LCP 1136, TBT 19924
+mobile initial run 2: score 70, LCP 1145, TBT 19935
+mobile initial run 3: score 68, LCP 1114, TBT 21066
+mobile optimized run 1: score 92, LCP 758, TBT 348
+mobile optimized run 2: score 91, LCP 760, TBT 366
+mobile optimized run 3: score 92, LCP 756, TBT 345
